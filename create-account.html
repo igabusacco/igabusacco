@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Create Account - IGABU SACCO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header + navbar: copy your homepage header/navbar here if you want -->
+<header class="sacco-header">
+  <img src="images/-zKakn3H_400x400.jpg" alt="SACCO Logo" style="width:100px;height:100px;object-fit:cover;border-radius:50%;">
+  <h1>IGABU BUHWEJU SACCO LTD</h1>
+  <p>Empowering Communities Through Savings & Loans</p>
+</header>
+
+<nav class="navbar">
+  <!-- paste your full navbar here (same as homepage) -->
+</nav>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
+  <h1>Create an Account</h1>
+</header>
+
+<!-- FORM -->
+<section class="account-form">
+  <form action="https://formsubmit.co/nuwarinjunahosea@gmail.com" method="POST" autocomplete="on">
+
+    <!-- Optional: redirect to thank-you page after submit -->
+    <!-- <input type="hidden" name="_next" value="https://yourdomain.com/success.html"> -->
+
+    <!-- Email subject and disable captcha -->
+    <input type="hidden" name="_subject" value="New IGABU SACCO Account Application">
+    <input type="hidden" name="_captcha" value="false">
+
+    <label for="fullname">Full Name</label>
+    <input id="fullname" name="Full Name" type="text" required>
+
+    <label for="phone">Phone Number</label>
+    <input id="phone" name="Phone Number" type="tel" required>
+
+    <label for="email">Email Address</label>
+    <input id="email" name="Email" type="email" required>
+
+    <label for="nid">National ID Number</label>
+    <input id="nid" name="National ID Number" type="text" required>
+
+    <label for="address">Address</label>
+    <input id="address" name="Address" type="text" required>
+
+    <label for="acct">Type of Account</label>
+    <select id="acct" name="Account Type" required>
+      <option value="">-- Select --</option>
+      <option>Savings Account</option>
+      <option>Loan Account</option>
+      <option>Business Account</option>
+    </select>
+
+    <label for="message">Message (optional)</label>
+    <textarea id="message" name="Message" rows="4"></textarea>
+
+    <button type="submit" class="submit-btn">Submit Application</button>
+  </form>
+</section>
+
+<!-- Footer: copy your homepage footer here -->
+<footer class="footer">
+  <!-- paste homepage footer content -->
+</footer>
+
+</body>
+</html>

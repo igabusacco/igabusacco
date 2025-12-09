@@ -1,0 +1,443 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+  }
+  
+  /* SACCO HEADER */
+  .sacco-header {
+    text-align: center;
+    padding: 20px;
+    background: #e2ffe2;
+  }
+  .sacco-header img { width: 100px; }
+  .sacco-header h1 { margin: 10px 0; color: #006400; }
+  .sacco-header p { font-style: italic; color: #004d00; }
+  
+  /* NAVBAR */
+  .navbar {
+    background: green;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+  }
+  .navbar .logo { color: white; font-size: 22px; font-weight: bold; }
+  .nav-links { list-style: none; display: flex; gap: 20px; }
+  .nav-links li a { color: white; text-decoration: none; font-size: 16px; }
+  .dropdown-menu { display: none; position: absolute; background: white; top: 35px; min-width: 160px; }
+  .dropdown-menu li a { color: black; display: block; padding: 8px 15px; }
+  .dropdown:hover .dropdown-menu { display: block; }
+  .menu-toggle { display: none; font-size: 26px; color: white; cursor: pointer; }
+  
+  /* RESPONSIVE NAVBAR */
+  @media(max-width: 768px) {
+    .menu-toggle { display: block; }
+    .nav-links { display: none; flex-direction: column; background: green; width: 100%; padding: 10px; }
+    .nav-links.active { display: flex; }
+    .dropdown-menu { position: static; background: white; }
+  }
+  
+  /* SLIDER */
+  .slider { position: relative; width: 100%; height: 350px; overflow: hidden; }
+  .slides { display: none; }
+  .slides img { width: 100%; height: 350px; object-fit: cover; }
+  .fade { animation: fadeEffect 1.5s ease; }
+  @keyframes fadeEffect { from {opacity:.4} to {opacity:1} }
+  
+  /* CONTENT */
+  .content { width: 90%; max-width: 900px; margin: 30px auto; text-align: center; }
+  
+  /* MISSION/VISION/VALUES BOX */
+  .mv-values { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin: 40px auto; max-width: 1000px; }
+  .mv-box { flex: 1 1 300px; border: 3px solid green; border-radius: 10px; padding: 20px; background: #e7ffe7; }
+  .mv-box h2 { color: #006400; }
+  
+  /* SERVICES */
+  .services { text-align: center; margin: 50px auto; }
+  .service-cards { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+  .card { flex: 1 1 250px; background: white; padding: 20px; border-radius: 10px; box-shadow: 0px 2px 10px rgba(0,0,0,0.1); }
+  .card h3 { color: green; }
+  .card a { color: green; text-decoration: none; font-weight: bold; }
+  .card a:hover { text-decoration: underline; }
+  
+  /* FOOTER */
+  .footer {
+    background: #001a4d;
+    color: white;
+    padding: 40px 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+  }
+  .footer-col h3 { margin-bottom: 10px; border-bottom: 2px solid #00c3ff; }
+  .footer-col a { display: block; color: #bbd8ff; text-decoration: none; margin-bottom: 6px; }
+  .footer-col a:hover { text-decoration: underline; }
+  .footer-col p { margin: 5px 0; }
+
+  /* SLIDER */
+.slider {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    /* remove fixed height */
+    max-height: 500px; /* optional, max height to avoid huge images */
+}
+
+.slides img {
+    width: 100%;
+    height: auto;      /* let height adjust automatically */
+    object-fit: contain; /* show full image without cropping */
+    display: block;
+    margin: 0 auto;    /* center image horizontally */
+}
+
+/* FOOTER */
+.footer {
+    background: #001a4d;
+    color: white;
+    padding: 40px 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+    text-align: left;
+}
+
+.footer-col h3 {
+    margin-bottom: 10px;
+    border-bottom: 2px solid #00c3ff;
+    padding-bottom: 5px;
+}
+
+.footer-col a {
+    display: flex;           /* icon + text in line */
+    align-items: center;
+    color: #bbd8ff;
+    text-decoration: none;
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+.footer-col a:hover {
+    color: #00c3ff;
+    transform: translateX(3px); /* subtle hover effect */
+}
+
+.footer-col a i {
+    margin-right: 8px;
+    font-size: 16px;
+    color: #bbd8ff;
+}
+
+  /* SLIDER CONTAINER */
+.slider {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    /* REMOVE fixed height or max-height */
+}
+
+/* SLIDES */
+.slides {
+    display: none;
+}
+
+/* SLIDE IMAGES */
+.slides img {
+    width: 100%;
+    height: auto;         /* Let height adjust automatically */
+    object-fit: contain;  /* Show full image without cropping */
+    display: block;
+    margin: 0 auto;       /* Center horizontally */
+    max-height: 80vh;     /* Optional: limit image height to 80% of viewport */
+}
+
+/* PAGE HEADER */
+.page-header {
+    background-color: #000;   /* black background */
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+}
+.page-header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* STATS COUNTER */
+.stats-section {
+    background-color: chocolate;  /* nice colored background */
+    text-align: center;
+    padding: 60px 20px;
+    color: #fff;
+}
+
+.stats-section .stat {
+    display: inline-block;
+    margin: 20px;
+}
+
+.stats-section .stat h2 {
+    font-size: 50px;
+    margin: 0;
+}
+
+.stats-section .stat p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+
+.head-office {
+    background-color: #f1f1f1;
+    padding: 40px 20px;
+    text-align: center;
+    max-width: 900px;
+    margin: 40px auto;
+    border-radius: 10px;
+}
+
+.head-office h2 {
+    color: #001a4d;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.head-office p {
+    font-size: 18px;
+    color: #333;
+    margin: 12px 0;
+}
+
+.head-office i {
+    color: #00c3ff;
+    margin-right: 10px;
+    font-size: 20px;
+    vertical-align: middle;
+}
+
+.office-image {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.office-image img {
+    width: 100%;
+    max-width: 600px; /* adjust as needed */
+    height: auto;     /* maintain aspect ratio */
+    border-radius: 10px;
+    object-fit: contain; /* ensures image is fully visible, not cut */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Management Team Section */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); /* auto-fit for responsiveness */
+    gap: 30px;
+    padding: 40px 20px;
+    justify-items: center;
+}
+
+.member {
+    text-align: center;
+}
+
+.member img {
+    width: 150px;           /* fixed size */
+    height: 150px;          /* fixed size */
+    object-fit: cover;      /* ensures no cut-off, scales nicely */
+    border-radius: 50%;     /* circular image */
+    border: 3px solid #00c3ff;
+    transition: transform 0.3s;
+}
+
+.member img:hover {
+    transform: scale(1.05); /* subtle hover zoom */
+}
+
+.member h4 {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #001a4d;
+}
+
+.member p {
+    font-size: 14px;
+    color: #555;
+    margin-top: 5px;
+}
+
+/* Page header */
+.page-header {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+/* Dropdown container */
+.navbar .dropdown {
+    position: relative;
+}
+
+/* Dropdown menu hidden by default */
+.navbar .dropdown .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%; /* below the parent */
+    left: 0;
+    background-color: #fff;
+    min-width: 180px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    z-index: 100;
+}
+
+/* Show dropdown when hovering parent <li> */
+.navbar .dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* Dropdown items */
+.navbar .dropdown .dropdown-menu li {
+    list-style: none;
+}
+
+.navbar .dropdown .dropdown-menu li a {
+    display: block;
+    padding: 10px 15px;
+    color: #001a4d;
+    text-decoration: none;
+}
+
+/* Hover effect for items */
+.navbar .dropdown .dropdown-menu li a:hover {
+    background-color: #00c3ff;
+    color: #fff;
+}
+
+/* Ensure navbar uses flex and items are vertically centered */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* this centers everything vertically */
+    padding: 10px 20px; /* adjust as needed */
+    background-color: green;
+  }
+  
+  /* Style for the links container */
+  .navbar ul.nav-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    align-items: center; /* vertically center links */
+  }
+  
+  /* Individual links */
+  .navbar ul.nav-links li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    display: flex;       /* make the link itself a flex container */
+    align-items: center; /* vertically center text within the link */
+  }
+  
+  /* Container for logo */
+.logo-container {
+    width: 120px;            /* Adjust size as needed */
+    height: 120px;
+    margin: 0 auto;          /* Center horizontally */
+    border-radius: 50%;      /* Makes it a perfect circle */
+    overflow: hidden;        /* Ensures image stays inside circle */
+    border: 4px solid green; /* Optional border color */
+  }
+  
+  /* Logo image inside the circle */
+  .logo-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;       /* Keeps image from being stretched */
+  }
+  
+  /* Header text */
+  .sacco-header h1 {
+    text-align: center;
+    margin: 10px 0 5px 0;
+    font-size: 24px;
+  }
+  
+  .sacco-header p {
+    text-align: center;
+    margin: 0;
+    font-size: 16px;
+    color: #555;
+  }
+  
+
+  /* Create Account form styles */
+.page-header {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+  }
+  .account-form {
+    max-width: 720px;
+    margin: 30px auto;
+    background: #f6fff6;
+    padding: 24px;
+    border-radius: 10px;
+    border: 2px solid #2e8b57;
+  }
+  .account-form label {
+    display:block;
+    margin: 10px 0 6px;
+    font-weight:600;
+  }
+  .account-form input,
+  .account-form select,
+  .account-form textarea {
+    width:100%;
+    padding:10px 12px;
+    border:1px solid #bbb;
+    border-radius:6px;
+    box-sizing:border-box;
+  }
+  .account-form textarea { resize:vertical; }
+  .submit-btn {
+    display:block;
+    width:100%;
+    padding:12px;
+    margin-top:16px;
+    background:#2e8b57;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+  }
+  .submit-btn:hover { background:#196f40; }
+  
+
+  .open-account {
+    background:#e8ffe8;
+    padding:40px 20px;
+    text-align:center;
+    border-top:4px solid #2e8b57;
+    border-bottom:4px solid #2e8b57;
+    margin-top:30px;
+  }
+  .open-account h2{ color:#2e8b57; font-size:26px; margin-bottom:8px; }
+  .open-account p{ color:#333; max-width:700px; margin:0 auto 18px; }
+  .open-account .open-btn{
+    display:inline-block; padding:12px 28px; background:#2e8b57; color:#fff; border-radius:30px; text-decoration:none;
+  }
+  .open-account .open-btn:hover{ background:#196f40; }
+  
